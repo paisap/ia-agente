@@ -1,0 +1,2 @@
+[console_scripts]
+neuer-radar = neuer_radar.cli.main:app
